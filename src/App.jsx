@@ -24,7 +24,7 @@ const PRODUCTOS = [
   { id: 9, name: 'Termo Digital de Lujo ', category: 'Smartwatch', price: 98000, img: '/termodigital.jpeg', desc: 'Pantalla de temperatura Táctil LCD HD. Incluye canastilla para infusión. Fabricado en Acero Inoxidable 304 SUS' },
   { id: 10, name: 'Cámara AntiEspia', category: 'Cámara', price: 340000, img: '/camaraminiespia.jpeg', desc: 'Esta cámara IP te permite ver en tiempo real lo que está sucediendo dentro de tu casa u oficina. ' },
   { id: 11, name: 'Bolsito Antirobo', category: 'Streaming', price: 95000, img: '/bolsitoantirobo.jpeg', desc: 'Pechera Manos libres importada pechera multifuncional ANTIRROBO con carga USB, material impermeable , Cierre interno, Candado de seguridad' },
-  { id: 11, name: 'Cinta Led RGB', category: 'Streaming', price: 95000, img: '/cintaled.jpeg', desc: 'Convierte tu TV en Smart TV con streaming en 4K y WiFi dual band.' }
+  { id: 11, name: 'Cinta Led RGB', category: 'Streaming', price: 95000, img: '/cintaled.jpeg', desc: 'Voltaje De La Cinta 12v Conexión A 110v Con El Adaptador Incluido. Control remoto para cambio de color y de movimiento ' }
 ];
 
 const CATEGORIAS = ['Todos', 'Smartwatch', 'Cámara', 'Streaming'];
@@ -73,7 +73,7 @@ export default function App() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Hablar con CORE DS - Tecnologies
+            ASESORIA Y PRECIOS
           </a>
         </div>
       </section>
